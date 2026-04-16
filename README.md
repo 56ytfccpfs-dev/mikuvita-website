@@ -1,1 +1,2 @@
 # mikuvita-website
+index.html
